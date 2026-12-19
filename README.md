@@ -49,7 +49,7 @@ The parameter examples are illustrative numeric inputs; available interactions a
 ```bash
 make       # build
 make clean # remove project and MiniLibX object files
-make fclean# remove object files and the executable
+make fclean # remove object files and the executable
 make re    # clean and rebuild
 ```
 
